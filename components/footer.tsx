@@ -1,7 +1,7 @@
-"use client"
+"use client";
 
-import Link from "next/link"
-import Image from "next/image"
+import Link from "next/link";
+import Image from "next/image";
 
 export default function Footer() {
   return (
@@ -100,15 +100,25 @@ export default function Footer() {
         <div className="footer-container">
           <div className="footer-about">
             <Link href="/" className="footer-logo">
-              <Image src="/placeholder.svg?height=40&width=40" alt="Conttabily Logo" width={40} height={40} />
+              <Image
+                src="/conttabily_symbol.svg?height=40&width=40"
+                alt="Conttabily Logo"
+                width={40}
+                height={40}
+              />
               <span>Conttabily</span>
             </Link>
             <p>
-              Oferecemos soluções contábeis e tributárias personalizadas para pequenas empresas, ajudando-as a crescer e
-              prosperar no competitivo mercado brasileiro.
+              Oferecemos soluções tributárias personalizadas para empresas,
+              ajudando-as a crescer e prosperar no competitivo mercado
+              brasileiro.
             </p>
             <div className="footer-social">
-              <a href="https://www.facebook.com/conttabily" className="social-icon" aria-label="Facebook">
+              <a
+                href="https://www.facebook.com/conttabily"
+                className="social-icon"
+                aria-label="Facebook"
+              >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="18"
@@ -123,7 +133,11 @@ export default function Footer() {
                   <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
                 </svg>
               </a>
-              <a href="https://www.instagram.com/conttabily" className="social-icon" aria-label="Instagram">
+              <a
+                href="https://www.instagram.com/conttabily"
+                className="social-icon"
+                aria-label="Instagram"
+              >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="18"
@@ -140,7 +154,11 @@ export default function Footer() {
                   <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
                 </svg>
               </a>
-              <a href="https://www.linkedin.com/company/conttabily" className="social-icon" aria-label="LinkedIn">
+              <a
+                href="https://www.linkedin.com/company/conttabily"
+                className="social-icon"
+                aria-label="LinkedIn"
+              >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="18"
@@ -213,5 +231,5 @@ export default function Footer() {
         </div>
       </div>
     </footer>
-  )
+  );
 }

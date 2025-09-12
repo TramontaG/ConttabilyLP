@@ -1,25 +1,25 @@
-"use client"
+"use client";
 
-import { useState, useEffect } from "react"
-import Image from "next/image"
-import Link from "next/link"
+import { useState, useEffect } from "react";
+import Image from "next/image";
+import Link from "next/link";
 
 export default function Header() {
-  const [isScrolled, setIsScrolled] = useState(false)
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
       if (window.scrollY > 50) {
-        setIsScrolled(true)
+        setIsScrolled(true);
       } else {
-        setIsScrolled(false)
+        setIsScrolled(false);
       }
-    }
+    };
 
-    window.addEventListener("scroll", handleScroll)
-    return () => window.removeEventListener("scroll", handleScroll)
-  }, [])
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   return (
     <header className={`header ${isScrolled ? "header-scrolled" : ""}`}>
@@ -67,7 +67,7 @@ export default function Header() {
         }
 
         .nav-link::after {
-          content: '';
+          content: "";
           position: absolute;
           bottom: -5px;
           left: 0;
@@ -142,7 +142,12 @@ export default function Header() {
 
       <div className="container header-container">
         <Link href="/" className="logo">
-          <Image src="/placeholder.svg?height=40&width=40" alt="Conttabily Logo" width={40} height={40} />
+          <Image
+            src="/conttabily_symbol.svg"
+            alt="Conttabily Logo"
+            width={40}
+            height={40}
+          />
           <span>Conttabily</span>
         </Link>
 
@@ -161,13 +166,21 @@ export default function Header() {
           </Link>
         </nav>
 
-        <button className="mobile-menu-btn" onClick={() => setMobileMenuOpen(true)} aria-label="Abrir menu">
+        <button
+          className="mobile-menu-btn"
+          onClick={() => setMobileMenuOpen(true)}
+          aria-label="Abrir menu"
+        >
           ☰
         </button>
       </div>
 
       <div className={`mobile-menu ${mobileMenuOpen ? "open" : ""}`}>
-        <button className="mobile-menu-close" onClick={() => setMobileMenuOpen(false)} aria-label="Fechar menu">
+        <button
+          className="mobile-menu-close"
+          onClick={() => setMobileMenuOpen(false)}
+          aria-label="Fechar menu"
+        >
           ✕
         </button>
         <nav className="mobile-nav">
@@ -186,5 +199,5 @@ export default function Header() {
         </nav>
       </div>
     </header>
-  )
+  );
 }

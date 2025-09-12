@@ -1,6 +1,6 @@
-"use client"
+"use client";
 
-import Image from "next/image"
+import Image from "next/image";
 
 export default function About() {
   return (
@@ -83,7 +83,7 @@ export default function About() {
       <div className="container about-container">
         <div className="about-image-container">
           <Image
-            src="/placeholder.svg?height=500&width=600"
+            src="/conttabily.png"
             alt="Equipe de contabilidade"
             fill
             style={{ objectFit: "cover" }}
@@ -92,13 +92,17 @@ export default function About() {
         <div className="about-content">
           <h2>Sobre a Conttabily</h2>
           <p className="about-text">
-            Há mais de 10 anos, a Conttabily oferece soluções contábeis e tributárias de excelência para pequenas
-            empresas em todo o Brasil. Nossa missão é simplificar a gestão fiscal dos nossos clientes, permitindo que
-            eles foquem no crescimento de seus negócios.
+            A Conttabily oferece soluções contábeis e tributárias de excelência
+            com foco na reforma tributária para pequenas empresas em todo o
+            Brasil. Nossa missão é simplificar a gestão fiscal dos nossos
+            clientes, permitindo que eles foquem no crescimento de seus
+            negócios.
           </p>
           <p className="about-text">
-            Nossa equipe é formada por profissionais altamente qualificados e atualizados com as constantes mudanças na
-            legislação tributária brasileira, garantindo um serviço de consultoria preciso e confiável.
+            Nossa equipe é formada por profissionais altamente qualificados e
+            atualizados com as constantes mudanças na legislação tributária
+            brasileira, garantindo um serviço de consultoria preciso e
+            confiável.
           </p>
 
           <div className="about-features">
@@ -186,5 +190,5 @@ export default function About() {
         </div>
       </div>
     </section>
-  )
+  );
 }

@@ -1,11 +1,11 @@
-import Header from "@/components/header"
-import Hero from "@/components/hero"
-import Services from "@/components/services"
-import About from "@/components/about"
-import Testimonials from "@/components/testimonials"
-import Contact from "@/components/contact"
-import Footer from "@/components/footer"
-import type { Metadata } from "next"
+import Header from "@/components/header";
+import Hero from "@/components/hero";
+import Services from "@/components/services";
+import About from "@/components/about";
+import Testimonials from "@/components/testimonials";
+import Contact from "@/components/contact";
+import Footer from "@/components/footer";
+import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Conttabily | Especialistas em Impostos para Pequenas Empresas",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     locale: "pt_BR",
     type: "website",
   },
-}
+};
 
 export default function Home() {
   return (
@@ -31,9 +31,8 @@ export default function Home() {
       <Hero />
       <Services />
       <About />
-      <Testimonials />
       <Contact />
       <Footer />
     </main>
-  )
+  );
 }

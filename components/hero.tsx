@@ -1,6 +1,6 @@
-"use client"
+"use client";
 
-import Image from "next/image"
+import Image from "next/image";
 
 export default function Hero() {
   return (
@@ -17,13 +17,17 @@ export default function Hero() {
         }
 
         .hero::before {
-          content: '';
+          content: "";
           position: absolute;
           top: 0;
           left: 0;
           right: 0;
           bottom: 0;
-          background: linear-gradient(135deg, rgba(30, 58, 138, 0.1) 0%, rgba(234, 88, 12, 0.05) 100%);
+          background: linear-gradient(
+            135deg,
+            rgba(30, 58, 138, 0.1) 0%,
+            rgba(234, 88, 12, 0.05) 100%
+          );
           z-index: 1;
         }
 
@@ -107,10 +111,12 @@ export default function Hero() {
 
       <div className="container hero-container">
         <div className="hero-content">
-          <h1 className="hero-title">Consultoria Contábil Especializada para Pequenas Empresas</h1>
+          <h1 className="hero-title">
+            Consultoria Contábil atualizada com a reforma tributária
+          </h1>
           <p className="hero-subtitle">
-            Simplificamos a gestão tributária do seu negócio para que você possa focar no que realmente importa: crescer
-            e prosperar.
+            Simplificamos a gestão tributária do seu negócio para que você possa
+            focar no que realmente importa: crescer e prosperar.
           </p>
           <a href="#contato" className="btn btn-primary">
             Agende uma Consulta Gratuita
@@ -119,7 +125,7 @@ export default function Hero() {
         <div className="hero-image-container">
           <div className="hero-shape"></div>
           <Image
-            src="/placeholder.svg?height=400&width=500"
+            src="/conttabily.png"
             alt="Consultoria contábil para pequenas empresas"
             fill
             style={{ objectFit: "contain" }}
@@ -128,5 +134,5 @@ export default function Hero() {
         </div>
       </div>
     </section>
-  )
+  );
 }

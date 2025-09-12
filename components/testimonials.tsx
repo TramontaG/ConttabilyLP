@@ -1,6 +1,6 @@
-"use client"
+"use client";
 
-import Image from "next/image"
+import Image from "next/image";
 
 export default function Testimonials() {
   const testimonials = [
@@ -22,7 +22,7 @@ export default function Testimonials() {
       image: "/placeholder.svg?height=80&width=80",
       text: "Trabalhar com a Conttabily me dá tranquilidade para focar no meu negócio. Eles cuidam de toda a parte contábil com eficiência e profissionalismo.",
     },
-  ]
+  ];
 
   return (
     <section id="depoimentos" className="testimonials section">
@@ -34,13 +34,17 @@ export default function Testimonials() {
         }
 
         .testimonials::before {
-          content: '';
+          content: "";
           position: absolute;
           top: 0;
           left: 0;
           width: 100%;
           height: 100%;
-          background: linear-gradient(135deg, rgba(30, 58, 138, 0.03) 0%, rgba(217, 119, 6, 0.03) 100%);
+          background: linear-gradient(
+            135deg,
+            rgba(30, 58, 138, 0.03) 0%,
+            rgba(217, 119, 6, 0.03) 100%
+          );
           z-index: 1;
         }
 
@@ -125,7 +129,10 @@ export default function Testimonials() {
       <div className="container testimonials-container">
         <div className="section-title">
           <h2>O Que Nossos Clientes Dizem</h2>
-          <p>Depoimentos de empresários que transformaram seus negócios com nossa consultoria</p>
+          <p>
+            Depoimentos de empresários que transformaram seus negócios com nossa
+            consultoria
+          </p>
         </div>
 
         <div className="testimonials-grid">
@@ -151,5 +158,5 @@ export default function Testimonials() {
         </div>
       </div>
     </section>
-  )
+  );
 }
